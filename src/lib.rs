@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: Apache-2.0
+// SPDX-License-Identifier: GPL-3.0-or-later
 //! SigmaOS-regional-format-management: regional format management component model.
 //!
 //! Real implementation: formats, events, validation, deterministic storage.
