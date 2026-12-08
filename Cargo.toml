@@ -3,8 +3,12 @@ name = "SigmaOS-regional-format-management"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS regional-format-management component - localization"
+description = "SigmaOS regional-format-management component - backend dispatch"
 
 [lib]
 name = "regional_format_management"
 path = "src/lib.rs"
+
+[[bin]]
+name = "SigmaOS-regional-format-management"
+path = "src/main.rs"
