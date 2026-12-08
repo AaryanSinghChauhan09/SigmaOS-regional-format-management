@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 use regional_format_management::*;
 
 fn main() {

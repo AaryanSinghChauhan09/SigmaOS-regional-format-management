@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-regional-format-management — locale & regional format audit.
 
 /// One locale category setting.
