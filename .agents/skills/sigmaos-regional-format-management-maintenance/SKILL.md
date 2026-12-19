@@ -1,6 +1,6 @@
 ---
 name: sigmaos-regional-format-management-maintenance
-description: Maintain SigmaOS-regional-format-management (system): Regional Format Management
+description: "Maintain SigmaOS-regional-format-management (system): Regional Format Management"
 ---
 
 # SigmaOS-regional-format-management Maintenance & Parity Skill
