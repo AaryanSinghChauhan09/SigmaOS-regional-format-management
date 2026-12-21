@@ -7,7 +7,7 @@ description = "Regional Format Management"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["SigmaOS-regional-format-management", "sigmaos-regional-format-management"]
 depends_on = []
 
 [maturity]
