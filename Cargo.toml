@@ -3,7 +3,7 @@ name = "SigmaOS-regional-format-management"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS regional-format-management component - backend dispatch"
+description = "Locale & regional format audit."
 
 [lib]
 name = "regional_format_management"
