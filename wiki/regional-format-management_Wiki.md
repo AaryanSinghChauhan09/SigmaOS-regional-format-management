@@ -4,7 +4,7 @@ Regional Format Management
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `SigmaOS-regional-format-management`, `sigmaos-regional-format-management`
 - **Maturity:** Implemented
 - **Language:** rust
 
