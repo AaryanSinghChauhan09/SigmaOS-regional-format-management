@@ -1,6 +1,6 @@
 # SigmaOS-regional-format-management Component Wiki
 
-Regional Format Management
+Locale & regional format audit.
 
 ## Component contract
 

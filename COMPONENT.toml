@@ -3,7 +3,7 @@ name = "SigmaOS-regional-format-management"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Regional Format Management"
+description = "Locale & regional format audit."
 upstream = []
 
 [contract]

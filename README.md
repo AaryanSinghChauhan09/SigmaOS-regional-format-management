@@ -1,6 +1,6 @@
 # SigmaOS-regional-format-management
 
-- **Description:** Regional Format Management
+- **Description:** Locale & regional format audit.
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~246 non-empty LOC
 - **Tests:** `tests/` present
